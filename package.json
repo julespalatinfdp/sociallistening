@@ -1,0 +1,14 @@
+{
+  "name": "topwords-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord - mots les plus fréquents d'un salon depuis une date donnée",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  }
+}
